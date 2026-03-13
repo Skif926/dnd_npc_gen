@@ -1,2 +1,15 @@
-# created by virtualenv automatically
-.venv
+.venv/
+venv/
+env/
+
+.idea/
+*.iml
+*.iws
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Локальные файлы базы (когда появится SQLite)
+*.sqlite3
+*.db
